@@ -1,4 +1,4 @@
-# Volver a Home: [Home](../../Home.md)
+# Volver a Home: [[Home]]
 
 # ZX Story Flow — Manual de Usuario (Español)
 
@@ -22,20 +22,20 @@ Estructura:
 
 Accede a las páginas individuales desde los enlaces siguientes:
 
-- [Gestión de proyecto](gestion-de-proyecto.md)
+- [[es/gestion-de-proyecto]]
 
 - MuCho / BASIC:
-  - [Opciones generales (MuCho/BASIC)](mucho-basic/opciones-generales.md)
-  - [Creando y relacionando pantallas (MuCho/BASIC)](mucho-basic/creando-y-relacionando-pantallas.md)
-  - [Editando pantallas (MuCho/BASIC)](mucho-basic/editando-pantallas.md)
-  - [Exportar BASIC](mucho-basic/exportar-basic.md)
-  - [Exportar TAP](mucho-basic/exportar-tap.md)
-  - [Exportar MuCho](mucho-basic/exportar-mucho.md)
+  - [[es/mucho-basic/opciones-generales]]
+  - [[es/mucho-basic/creando-y-relacionando-pantallas]]
+  - [[es/mucho-basic/editando-pantallas]]
+  - [[es/mucho-basic/exportar-basic]]
+  - [[es/mucho-basic/exportar-tap]]
+  - [[es/mucho-basic/exportar-mucho]]
 
 - CYD:
-  - [Opciones generales (CYD)](cyd/opciones-generales.md)
-  - [Creando y relacionando pantallas (CYD)](cyd/creando-y-relacionando-pantallas.md)
-  - [Editando pantallas (CYD)](cyd/editando-pantallas.md)
-  - [Exportar CYD](cyd/exportar-cyd.md)
+  - [[es/cyd/opciones-generales]]
+  - [[es/cyd/creando-y-relacionando-pantallas]]
+  - [[es/cyd/editando-pantallas]]
+  - [[es/cyd/exportar-cyd]]
 
 Si quieres que genere capturas de pantalla o que extraiga ejemplos concretos del repositorio, indícamelo y los incluiré en las páginas relevantes.

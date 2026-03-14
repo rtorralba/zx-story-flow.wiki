@@ -1,4 +1,4 @@
-# Volver a Home: [Home](../../Home.md)
+# Volver a Home: [[Home]]
 
 # Gestión de proyecto
 
