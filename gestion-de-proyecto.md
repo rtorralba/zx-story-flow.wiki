@@ -30,8 +30,9 @@ Podemos guardar el proyecto (cosa altamente recomendable) si vamos a `Proyecto`-
 Con la opción `Proyecto`-`Cargar` podemos recuperar un proyecto previamente guardado.
 
 Por ultimo nos quedan las opciones `Importar` y `Exportar`
-
-
-
-  - Opciones de exportación: selecciona si deseas exportar como `.tap`, `.txt (MuCho)` o `.cyd`.
-
+Con `Importar` podemos cargar un proyecto en formato `.txt` o `.mucho` para editarlo con ZX STORY FLOW.
+Con la opción `Exportar` podremos realizar varias opciones:
+Exportar a `Imagen PNG`: Con esta opción podremos generar un archivo PNG con la imagen de todos los nodos y conexiones de nuestra aventura.
+Exportar a `.Tap`: Crearemos un archivo .tap con nuestra aventura en formato BASIC que podremos cargar en cualquier emulador o maquina real.
+Exportar a `MuCho`: Se creara un archivo que será reconocible por MuCho para continuar creando tu aventura con ese motor.
+Exportar a `BASIC`: Nos creará un archivo con las instrucciones en BASIC de nuestra aventura, para que los mas "entendidos" puedan modificarla a su gusto.
