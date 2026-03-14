@@ -2,8 +2,8 @@ Bienvenido a la documentación del proyecto ZX Story Flow. Aquí encontrarás el
 
 Elige tu idioma:
 
-- [[ZX-Story-Flow/es/README|Documentación en Español]]
-- [[ZX-Story-Flow/en/README|Documentation in English]]
+- [[Documentación en Español|ZX-Story-Flow/es/README]]
+- [[Documentation in English|ZX-Story-Flow/en/README]]
 
 Si necesitas otra ayuda o quieres que incluya más ejemplos, dímelo y los añado.
 
