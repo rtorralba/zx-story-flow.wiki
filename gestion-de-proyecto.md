@@ -2,7 +2,7 @@
 
 # Gestión de proyecto
 
-Como empezar un nuevo proyecto, gestionar su guardado y que opciones generales tenemos.
+Como empezar un nuevo proyecto, gestionar su guardado y recuperación posterior y que opciones generales tenemos.
 
 Lo primero que tenemos que tener en cuenta es que ZX STORY FLOW es una aplicación web, y recordará por donde ibas cuando vuelvas a entrar en la pagina (si no cambias de ordenador o navegador) y podrás continuar con lo que estabas haciendo, pero te recomendamos siempre guardar tu proyecto.
 
