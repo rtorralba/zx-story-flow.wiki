@@ -6,7 +6,7 @@ Como empezar un nuevo proyecto, gestionar su guardado y recuperación posterior 
 
 Lo primero que tenemos que tener en cuenta es que ZX STORY FLOW es una aplicación web, y recordará por donde ibas cuando vuelvas a entrar en la pagina (si no cambias de ordenador o navegador) y podrás continuar con lo que estabas haciendo, pero te recomendamos siempre guardar tu proyecto.
 
-Si es la primera vez que entras en ZX STORY FLOW te encontraras con un proyecto en blanco llamado "Untitled", lo ideal es que empieces por cambiarle el nombre.
+Si es la primera vez que entras en ZX STORY FLOW te encontraras con un proyecto en blanco llamado "Untitled", lo ideal es que empieces por cambiarle el nombre. Si teníamos algún proyecto en curso y queremos empezar uno nuevo pulsaremos en `Proyecto`--`Nuevo`.
 
 Ahora debemos definir que tipo de proyecto vamos a realizar, para ello vamos a `Proyecto`, `Config` y lo primero que tenemos que indicar es que `Tipo de proyecto` vamos a utilizar:
 
@@ -24,20 +24,14 @@ Las OPCIONES son las líneas de texto que nos aparecerán en la parte baja de la
 
 Y por ultimo tenemos la sección solo para `BASIC` donde podemos seleccionar la pantalla que se mostrara durante la carga del juego, que deberá ser en formato scr para ZX SPECTRUM. 
 
-1. Nuevo proyecto
-  - En la aplicación, selecciona `Nuevo proyecto` o `New`.
-  - Asigna un nombre y, opcionalmente, una descripción.
+Y ya hemos terminado en la sección `Config` de ZX STORY FLOW, podemos cerrar en X de arriba.
 
-2. Guardar y cargar
-  - Usa `Guardar` para descargar el JSON del proyecto a tu equipo.
-  - Usa `Cargar` para importar un proyecto existente (archivo `.json`).
+Podemos guardar el proyecto (cosa altamente recomendable) si vamos a `Proyecto`-`Guardar`, automáticamente el nombre del proyecto será el mismo que hayamos asignado al principio, pero podemos poner el que queramos, se guardará en formato .json.
+Con la opción `Proyecto`-`Cargar` podemos recuperar un proyecto previamente guardado.
 
-3. Tipos de proyecto
-  - Selecciona el formato objetivo: `MuCho`, `BASIC/TAP` o `CYD`. Esto ajusta las opciones de exportación y algunas reglas (longitud de línea, atributos de color, etc.).
+Por ultimo nos quedan las opciones `Importar` y `Exportar`
 
-4. Configuración general
-  - Colores globales: define INK/PAPER/BRIGHT/FLASH por defecto.
-  - Variables globales: valores reutilizables para condiciones y saltos.
+
+
   - Opciones de exportación: selecciona si deseas exportar como `.tap`, `.txt (MuCho)` o `.cyd`.
 
-Consejo: guarda versiones frecuentes con nombres distintos (v1, v1.1) para evitar pérdida de trabajo.
