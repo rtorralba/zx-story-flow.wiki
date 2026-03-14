@@ -2,8 +2,11 @@
 
 # Gestión de proyecto
 
-Esta página explica cómo crear, abrir y configurar proyectos dentro de ZX Story Flow (orientado a usuarios que usarán la versión en itch.io o la versión web embebida).
+Como empezar un nuevo proyecto y que opciones tenemos.
 
+Lo primero que tenemos que tener en cuenta es que ZX STORY FLOW es una aplicación web, y recordará por donde ibas cuando vuelvas a entrar en la pagina (si no cambias de ordenador o navegador) y podrás continuar con lo que estabas haciendo, pero te recomendamos siempre guardar tu proyecto.
+
+Si es la primera vez que entras en ZX STORY FLOW te encontraras con un proyecto en blanco llamado "Untitled", lo ideal es que empieces por cambiarle el nombre.
 1. Nuevo proyecto
   - En la aplicación, selecciona `Nuevo proyecto` o `New`.
   - Asigna un nombre y, opcionalmente, una descripción.
@@ -19,8 +22,5 @@ Esta página explica cómo crear, abrir y configurar proyectos dentro de ZX Stor
   - Colores globales: define INK/PAPER/BRIGHT/FLASH por defecto.
   - Variables globales: valores reutilizables para condiciones y saltos.
   - Opciones de exportación: selecciona si deseas exportar como `.tap`, `.txt (MuCho)` o `.cyd`.
-
-5. Ejemplos y plantillas
-  - La aplicación puede incluir ejemplos; carga uno para ver estructura y prácticas recomendadas.
 
 Consejo: guarda versiones frecuentes con nombres distintos (v1, v1.1) para evitar pérdida de trabajo.
