@@ -9,7 +9,7 @@ Esta sección actúa como índice para la documentación orientada a usuarios de
 - [[Gestión de proyecto]]
 — Cómo crear, abrir y configurar un proyecto en la aplicación.
 - MuCho / BASIC:
-  - [Opciones generales](ZX-Story-Flow/mucho-basic/opciones-generales)
+  - [Opciones generales](mucho-basic/opciones-generales)
   - [Creando y relacionando pantallas](ZX-Story-Flow/mucho-basic/creando-y-relacionando-pantallas)
   - [Editando pantallas](ZX-Story-Flow/mucho-basic/editando-pantallas)
   - [Exportar BASIC](ZX-Story-Flow/mucho-basic/exportar-basic)
