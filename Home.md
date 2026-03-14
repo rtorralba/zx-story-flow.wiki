@@ -1,6 +1,6 @@
 # ZX Story Flow — Manual de Usuario
 
-En este manual te explicaremos como empezar tu nuevo proyecto de ZX STORY FLOW; la documentación esta organizada por tipo de proyecto: MuCho, BASIC y CYD, así como por las tareas mas comunes que podemos realizar en cada uno de ellos.
+> En este manual te explicaremos como empezar tu nuevo proyecto de ZX STORY FLOW; la documentación esta organizada por tipo de proyecto: MuCho, BASIC y CYD, así como por las tareas mas comunes que podemos realizar en cada uno de ellos.
 
 Recuerda que para cualquier duda que no te resuelva este manual, error que detectes o sugerencia puedes acudir al canal de Telegram.
 
