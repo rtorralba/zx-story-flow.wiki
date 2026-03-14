@@ -1,5 +1,3 @@
-# ZX Story Flow
-
 Bienvenido a la documentación del proyecto ZX Story Flow. Aquí encontrarás el manual de usuario con instrucciones, ejemplos y solución de problemas para usar ZX Story Flow.
 
 Elige tu idioma:
