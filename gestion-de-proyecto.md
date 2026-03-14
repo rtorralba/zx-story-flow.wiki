@@ -20,7 +20,7 @@ El BORDE y PAGINA todos sabemos lo que es, quizá el SEPARADOR y las OPCIONES, s
 
 El SEPARADOR es una "línea", "adorno" o "greca" que separa el texto de la historia de las opciones a elegir para continuar, en ZX STORY FLOW esta "línea" se puede hacer a nuestro gusto en este mismo apartado de configuración, en la sección `Gráficos` en la parte inferior, `Grafico Separador`. Aquí ponemos crear pixel a pixel con los colores de INK y PAPER seleccionados en `Separador` el grafico que queremos que aparezca entre el texto y las opciones, recordando siempre que este grafico se repetirá de izquierda a derecha de forma continua hasta completar la línea de separación.
 
-Las OPCIONES son las líneas de texto que nos aparecerán en la parte baja de la pantalla para que decidamos que acción vamos a realizar en la aventura, estas opciones estarán precedidas de un "icono" que nos indicaran que dicha opción es la seleccionada, y aquí es donde entra en acción el editor de `Grafico Selector`, con el podremos dibujar que forma y colores, definidos en `Separador`, INK y PAPER, queremos que tenga el selector de opciones.
+Las OPCIONES son las líneas de texto que nos aparecerán en la parte baja de la pantalla para que decidamos que acción vamos a realizar en la aventura, estas opciones estarán precedidas de un "icono" que nos indicaran que dicha opción es la seleccionada, y aquí es donde entra en acción el editor de `Grafico Selector`, con el podremos dibujar que forma y colores, definidos en `Separador, queremos que tenga el selector de opciones.
 
 1. Nuevo proyecto
   - En la aplicación, selecciona `Nuevo proyecto` o `New`.
