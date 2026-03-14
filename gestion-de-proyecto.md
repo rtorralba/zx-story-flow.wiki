@@ -8,9 +8,9 @@ Lo primero que tenemos que tener en cuenta es que ZX STORY FLOW es una aplicaci�
 
 Si es la primera vez que entras en ZX STORY FLOW te encontraras con un proyecto en blanco llamado "Untitled", lo ideal es que empieces por cambiarle el nombre.
 
-Ahora debemos definir que tipo de proyecto vamos a realizar, para ello vamos a `Proyecto`, `Config` y lo primero que tenemos que indicar es en `Tipo de proyecto` que formato vamos a utilizar:
+Ahora debemos definir que tipo de proyecto vamos a realizar, para ello vamos a `Proyecto`, `Config` y lo primero que tenemos que indicar es que `Tipo de proyecto` vamos a utilizar:
 
-***Test
+Si vamos a realizar una aventura en BASIC o la vamos a exportar a MuCho, seleccionaremos la opción `MuCho`, si vamos a realizar una aventura que exportaremos a `CYD` seleccionaremos esta opción.
 
 1. Nuevo proyecto
   - En la aplicación, selecciona `Nuevo proyecto` o `New`.
