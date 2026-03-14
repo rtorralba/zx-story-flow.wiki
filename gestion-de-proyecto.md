@@ -22,6 +22,8 @@ El SEPARADOR es una "línea", "adorno" o "greca" que separa el texto de la histo
 
 Las OPCIONES son las líneas de texto que nos aparecerán en la parte baja de la pantalla para que decidamos que acción vamos a realizar en la aventura, estas opciones estarán precedidas de un "icono" que nos indicaran que dicha opción es la seleccionada, y aquí es donde entra en acción el editor de `Grafico Selector`, con el podremos dibujar que forma y colores, definidos en `Separador`, queremos que tenga el selector de opciones.
 
+Y por ultimo tenemos la sección solo para `BASIC` donde podemos seleccionar la pantalla que se mostrara durante la carga del juego, que deberá ser en formato scr para ZX SPECTRUM. 
+
 1. Nuevo proyecto
   - En la aplicación, selecciona `Nuevo proyecto` o `New`.
   - Asigna un nombre y, opcionalmente, una descripción.
