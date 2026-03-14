@@ -1,4 +1,4 @@
-[[Home]] > [[ZX-Story-Flow/README|Español]]
+[[Home]]
 
 # Editando pantallas (MuCho / BASIC)
 

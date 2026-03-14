@@ -1,4 +1,4 @@
-[[Home]] > [[ZX-Story-Flow/README|Español]]
+[[Home]]
 
 # Creando y relacionando pantallas (MuCho / BASIC)
 

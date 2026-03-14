@@ -1,4 +1,4 @@
-[[Home]] > [[ZX-Story-Flow/README|Español]]
+[[Home]]
 
 # Gestión de proyecto
 

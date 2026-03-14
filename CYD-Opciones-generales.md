@@ -1,4 +1,4 @@
-[[Home]] > [[ZX-Story-Flow/es/README|Español]]
+[[Home]]
 
 # Opciones generales (CYD)
 
