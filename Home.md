@@ -6,18 +6,18 @@ Esta sección actúa como índice para la documentación orientada a usuarios de
 
 Índice:
 
-- [[ZX-Story-Flow/gestion-de-proyecto|Gestión de proyecto]] — Cómo crear, abrir y configurar un proyecto en la aplicación.
+- [Gestión de proyecto](ZX-Story-Flow/gestion-de-proyecto) — Cómo crear, abrir y configurar un proyecto en la aplicación.
 - MuCho / BASIC:
-  - [[ZX-Story-Flow/mucho-basic/opciones-generales|Opciones generales]]
-  - [[ZX-Story-Flow/mucho-basic/creando-y-relacionando-pantallas|Creando y relacionando pantallas]]
-  - [[ZX-Story-Flow/mucho-basic/editando-pantallas|Editando pantallas]]
-  - [[ZX-Story-Flow/mucho-basic/exportar-basic|Exportar BASIC]]
-  - [[ZX-Story-Flow/mucho-basic/exportar-tap|Exportar TAP]]
-  - [[ZX-Story-Flow/mucho-basic/exportar-mucho|Exportar MuCho]]
+  - [Opciones generales](ZX-Story-Flow/mucho-basic/opciones-generales)
+  - [Creando y relacionando pantallas](ZX-Story-Flow/mucho-basic/creando-y-relacionando-pantallas)
+  - [Editando pantallas](ZX-Story-Flow/mucho-basic/editando-pantallas)
+  - [Exportar BASIC](ZX-Story-Flow/mucho-basic/exportar-basic)
+  - [Exportar TAP](ZX-Story-Flow/mucho-basic/exportar-tap)
+  - [Exportar MuCho](ZX-Story-Flow/mucho-basic/exportar-mucho)
 - CYD:
-  - [[ZX-Story-Flow/cyd/opciones-generales|Opciones generales]]
-  - [[ZX-Story-Flow/cyd/creando-y-relacionando-pantallas|Creando y relacionando pantallas]]
-  - [[ZX-Story-Flow/cyd/editando-pantallas|Editando pantallas]]
-  - [[ZX-Story-Flow/cyd/exportar-cyd|Exportar CYD]]
+  - [Opciones generales](ZX-Story-Flow/cyd/opciones-generales)
+  - [Creando y relacionando pantallas](ZX-Story-Flow/cyd/creando-y-relacionando-pantallas)
+  - [Editando pantallas](ZX-Story-Flow/cyd/editando-pantallas)
+  - [Exportar CYD](ZX-Story-Flow/cyd/exportar-cyd)
 
 Si quieres que genere capturas de pantalla o que extraiga ejemplos concretos del repositorio, indícamelo y los incluiré en las páginas relevantes.
