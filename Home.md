@@ -8,7 +8,7 @@ Recuerda que para cualquier duda que no te resuelva este manual, error que detec
 
 Índice:
 
-- [Gestión de proyecto](gestion-de-proyecto) — Cómo crear, abrir y configurar un proyecto.
+- [Gestión y configuración general de proyecto](gestion-de-proyecto) — Cómo crear, abrir y configurar un proyecto.
 - MuCho / BASIC:
   - [Opciones generales](MuCho-BASIC-Opciones-generales)
   - [Creando y relacionando pantallas](MuCho-BASIC-Creando-y-Relacionando-pantallas)
