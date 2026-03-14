@@ -12,6 +12,8 @@ Ahora debemos definir que tipo de proyecto vamos a realizar, para ello vamos a `
 
 Si vamos a realizar una aventura en BASIC o la vamos a exportar a MuCho, seleccionaremos la opción `MuCho`, si vamos a realizar una aventura que exportaremos a `CYD` seleccionaremos esta opción.
 
+Ahora debemos decidir que `Interfaz de Edición` queremos utilizar; si nuestra aventura se va a realizar en BASIC la opción `Vista Sencilla` es la que debemos elegir, la vista avanzada no nos proporciona nada de utilidad para BASIC, si vamos a exportarla a MuCho o CYD es indispensable utilizar la opción `Vista Avanzada`.
+
 1. Nuevo proyecto
   - En la aplicación, selecciona `Nuevo proyecto` o `New`.
   - Asigna un nombre y, opcionalmente, una descripción.
