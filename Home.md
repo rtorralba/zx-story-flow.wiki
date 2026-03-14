@@ -6,7 +6,7 @@ Esta sección actúa como índice para la documentación orientada a usuarios de
 
 Índice:
 
-- [[gestion-de-proyecto]] — Cómo crear, abrir y configurar un proyecto en la aplicación.
+- [Gestión de proyecto](gestion-de-proyecto) — Cómo crear, abrir y configurar un proyecto en la aplicación.
 - MuCho / BASIC:
   - [[MuCho-BASIC-Opciones-generales|Opciones generales]]
   - [[MuCho-BASIC-Creando-y-Relacionando-pantallas|Creando y relacionando pantallas]]
