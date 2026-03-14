@@ -2,11 +2,16 @@
 
 # Gestión de proyecto
 
-Como empezar un nuevo proyecto y que opciones tenemos.
+Como empezar un nuevo proyecto, gestionar su guardado y que opciones generales tenemos.
 
 Lo primero que tenemos que tener en cuenta es que ZX STORY FLOW es una aplicación web, y recordará por donde ibas cuando vuelvas a entrar en la pagina (si no cambias de ordenador o navegador) y podrás continuar con lo que estabas haciendo, pero te recomendamos siempre guardar tu proyecto.
 
 Si es la primera vez que entras en ZX STORY FLOW te encontraras con un proyecto en blanco llamado "Untitled", lo ideal es que empieces por cambiarle el nombre.
+
+Ahora debemos definir que tipo de proyecto vamos a realizar, para ello vamos a `Proyecto`, `Config` y lo primero que tenemos que indicar es en `Tipo de proyecto` que formato vamos a utilizar:
+
+***Test
+
 1. Nuevo proyecto
   - En la aplicación, selecciona `Nuevo proyecto` o `New`.
   - Asigna un nombre y, opcionalmente, una descripción.
