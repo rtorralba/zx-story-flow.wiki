@@ -29,7 +29,7 @@ Y ya hemos terminado en la sección `Config` de ZX STORY FLOW, podemos cerrar en
 Podemos guardar el proyecto (cosa altamente recomendable) si vamos a `Proyecto`-`Guardar`, automáticamente el nombre del proyecto será el mismo que hayamos asignado al principio, pero podemos poner el que queramos, se guardará en formato .json.
 Con la opción `Proyecto`-`Cargar` podemos recuperar un proyecto previamente guardado.
 
-Por ultimo nos quedan las opciones `Importar` y `Exportar`
+Por ultimo nos quedan las opciones `Importar` y `Exportar.
 Con `Importar` podemos cargar un proyecto en formato `.txt` o `.mucho` para editarlo con ZX STORY FLOW.
 Con la opción `Exportar` podremos realizar varias opciones:
 Exportar a `Imagen PNG`: Con esta opción podremos generar un archivo PNG con la imagen de todos los nodos y conexiones de nuestra aventura.
