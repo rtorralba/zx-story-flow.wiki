@@ -1,4 +1,4 @@
-# Volver a Home: [[Home]]
+[[Home]] > [[ZX-Story-Flow/es/README|Español]]
 
 # Exportar CYD
 
