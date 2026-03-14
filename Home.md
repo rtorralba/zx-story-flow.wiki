@@ -8,16 +8,16 @@ Esta sección actúa como índice para la documentación orientada a usuarios de
 
 - [Gestión de proyecto](gestion-de-proyecto) — Cómo crear, abrir y configurar un proyecto en la aplicación.
 - MuCho / BASIC:
-  - [[MuCho-BASIC-Opciones-generales|Opciones generales]]
-  - [[MuCho-BASIC-Creando-y-Relacionando-pantallas|Creando y relacionando pantallas]]
-  - [[MuCho-BASIC-Editando-pantallas|Editando pantallas]]
-  - [[MuCho-BASIC-Exportar-BASIC|Exportar BASIC]]
-  - [[MuCho-BASIC-Exportar-TAP|Exportar TAP]]
-  - [[MuCho-BASIC-Exportar-MuCho|Exportar MuCho]]
+  - [Opciones generales](MuCho-BASIC-Opciones-generales)
+  - [Creando y relacionando pantallas](MuCho-BASIC-Creando-y-Relacionando-pantallas)
+  - [Editando pantallas](MuCho-BASIC-Editando-pantallas)
+  - [Exportar BASIC](MuCho-BASIC-Exportar-BASIC)
+  - [Exportar TAP](MuCho-BASIC-Exportar-TAP)
+  - [Exportar MuCho](MuCho-BASIC-Exportar-MuCho)
 - CYD:
-  - [[CYD-Opciones-generales|Opciones generales]]
-  - [[CYD-Creando-y-Relacionando-pantallas|Creando y relacionando pantallas]]
-  - [[CYD-Editando-pantallas|Editando pantallas]]
-  - [[CYD-Exportar-CYD|Exportar CYD]]
+  - [Opciones generales](CYD-Opciones-generales)
+  - [Creando y relacionando pantallas](CYD-Creando-y-Relacionando-pantallas)
+  - [Editando pantallas](CYD-Editando-pantallas)
+  - [Exportar CYD](CYD-Exportar-CYD)
 
 Si quieres que genere capturas de pantalla o que extraiga ejemplos concretos del repositorio, indícamelo y los incluiré en las páginas relevantes.
