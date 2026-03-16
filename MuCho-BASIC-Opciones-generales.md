@@ -24,8 +24,7 @@ Salvo que se indique lo contrario mas adelante el proyecto usara estos atributos
 ## Configuración específica solo para BASIC.
 
 - `Pantalla de carga (SCR)`
-
-*** ghjgh
+* fgf
 
 - con el botón `Seleccionar archivo` cargamos desde tu ordenador el archivo de imagen en formato .SCR que se usara como pantalla de carga.
 - `Pantalla de carga (SCR)`: con el botón `Seleccionar archivo` cargamos desde tu ordenador el archivo de imagen en formato .SCR que se usara como pantalla de carga.
