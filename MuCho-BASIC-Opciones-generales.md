@@ -5,9 +5,9 @@
 
 Aqui podemos configurar los proyectos orientados a MuCho y BASIC.
 
-### Tipo de Proyecto
+### Tipo de Proyecto.
 ## MuCho: para crear un proyecto  y exportarlo a MuCho o crear un .TAP en BASIC.
-## CYD: para crear un proyecto y exportarlo a CYD
+## CYD: para crear un proyecto y exportarlo a CYD.
 
   - `Page` (atributo para la el texto de la página)
   - `Separator` (atributo para la línea separadora)
