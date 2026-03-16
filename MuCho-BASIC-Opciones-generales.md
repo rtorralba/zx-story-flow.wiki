@@ -13,12 +13,13 @@ Aqui podemos configurar los proyectos orientados a MuCho y BASIC.
 -  `Vista Sencilla`: es la vista por defecto para proyectos BASIC, no se necesitan mas opciones para exportar a .TAP.
 -  `Vista Avanzada`: si activamos esta opción tendremos, por defecto, la configuración especifica para proyectos de MuCHo.
 
-### Configurar los colores por defecto
+### Configurar los colores por defecto.
 Salvo que se indique lo contrario mas adelante el proyecto usara estos atributos de colores, así como el Brillo y Flash indicados.
-  - `Borde`: atributo de color por defecto del borde de pantalla
-  - `Página` atributo de color por defecto para el Papel y la Tinta de la página.
-  - `Interface` (atributo para opciones y menús)
-  - `Border` (atributo para el borde)
+  - `Borde`: atributos de color por defecto del borde de pantalla.
+  - `Página`: atributos de color por defecto para el Papel y la Tinta de la página.
+  - `Separador`: atributos de color para la línea separadora, son los colores que se usaran en la creación del `Gráfico Separador`
+  - `Opciones`: atributos de color tanto para el texto de nuestra aventura como para el `Gráfico Selector` que creemos.
+
 
 ## Configuración específica de página (BASIC)
 
