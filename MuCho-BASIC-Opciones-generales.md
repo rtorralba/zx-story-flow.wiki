@@ -17,7 +17,7 @@ Aqui podemos configurar los proyectos orientados a MuCho y BASIC.
 Salvo que se indique lo contrario mas adelante el proyecto usara estos atributos de colores, así como el Brillo y Flash indicados.
   - `Borde`: atributos de color por defecto del borde de pantalla.
   - `Página`: atributos de color por defecto para el Papel y la Tinta de la página.
-  - `Separador`: atributos de color para la línea separadora, son los colores que se usaran en la creación del `Gráfico Separador`
+  - `Separador`: atributos de color con el que crearemos el `Gráfico Separador`.
   - `Opciones`: atributos de color tanto para el texto de nuestra aventura como para el `Gráfico Selector` que creemos.
 
 
