@@ -6,7 +6,7 @@
 Aqui podemos configurar los proyectos orientados a MuCho y BASIC.
 
 ### Tipo de Proyecto.
--  MuCho: podemos crear un proyecto y exportarlo a MuCho o crear un .TAP en BASIC.
+-  MuCho: para crear un proyecto y exportarlo a MuCho o crear un .TAP en BASIC.
 -  CYD: sirve para crear un proyecto y exportarlo a CYD.
 
 ### Interfaz de Edición.
