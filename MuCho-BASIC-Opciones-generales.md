@@ -13,6 +13,7 @@ Aqui podemos configurar los proyectos orientados a MuCho y BASIC.
 -  Vista Sencilla: es la vista por defecto para proyectos BASIC, no se necesitan mas opciones para exportar a .TAP.
 -  Vista Avanzada: si activamos esta opción tendremos, por defecto, la configuración especifica para proyectos de MuCHo.
 
+### Configurar los colores por defecto.
   - `Page` (atributo para la el texto de la página)
   - `Separator` (atributo para la línea separadora)
   - `Interface` (atributo para opciones y menús)
