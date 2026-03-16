@@ -25,5 +25,5 @@ Salvo que se indique lo contrario mas adelante el proyecto usara estos atributos
 
 - `Pantalla de carga (SCR)`: con el botón `Seleccionar archivo` cargamos desde el ordenador el archivo de imagen en formato .SCR que se usara como pantalla de carga y con el botón `Borrar` lo eliminamos.
 - `Fuente (.bin)`: con el botón `Seleccionar archivo` cargamos desde el ordenador el archivo de fuente en formato .bin que se usara en la aventura y con el botón `Borrar` lo eliminamos y volvemos a la fuente por defecto del Spectrum.
-- `Gráfico del separador`: aquí podemos crear el grafico separador, pulsando con el ratón pintamos o borramos.
-- `Gráfico del selector`: aquí podemos crear el grafico selector, pulsando con el ratón pintamos o borramos.
+- `Gráfico Separador`: aquí podemos crear el grafico separador, pulsando con el ratón pintamos o borramos.
+- `Gráfico Selector`: aquí podemos crear el grafico selector, pulsando con el ratón pintamos o borramos.
