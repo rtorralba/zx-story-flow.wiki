@@ -21,7 +21,7 @@ Salvo que se indique lo contrario mas adelante el proyecto usara estos atributos
   - `Opciones`: atributos de color tanto para el texto de nuestra aventura como para el `Gráfico Selector` que creemos.
 
 
-## Configuración específica de página (BASIC)
+## Configuración específica solo para BASIC.
 
 - Pantalla de carga
 - Gráfico del separador
