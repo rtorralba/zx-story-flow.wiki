@@ -22,12 +22,9 @@ Salvo que se indique lo contrario mas adelante el proyecto usara estos atributos
 
 
 ## Configuración específica solo para BASIC.
-# uno
-## dos
-### tres
 
 - `Pantalla de carga (SCR)`
-
+> hgjkhgjk
 - con el botón `Seleccionar archivo` cargamos desde tu ordenador el archivo de imagen en formato .SCR que se usara como pantalla de carga.
 - `Pantalla de carga (SCR)`: con el botón `Seleccionar archivo` cargamos desde tu ordenador el archivo de imagen en formato .SCR que se usara como pantalla de carga.
 - Gráfico del separador
