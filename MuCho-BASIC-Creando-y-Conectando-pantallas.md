@@ -1,12 +1,13 @@
 [[Home]]
 
-# Creando y relacionando pantallas (MuCho / BASIC)
+# Creando y conectando pantallas (MuCho / BASIC)
 
 Pasos para crear pantallas (nodos) y enlazarlas entre sí.
 
 1. Crear una pantalla
-  - Haz clic en `Añadir pantalla` o el botón `+` del editor.
-  - Escribe el texto principal de la pantalla en el campo de contenido.
+  - Haz clic en `Pantalla` para añadirla al espacio de trabajo.
+  - Haz doble click o pulsa en la rueda dentada en la pantalla que has añadido.
+
 
 2. Añadir opciones
   - En la sección de opciones/outputs, añade cada respuesta que quieras mostrar.
