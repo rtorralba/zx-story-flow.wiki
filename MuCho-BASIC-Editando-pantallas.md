@@ -2,26 +2,45 @@
 
 # Editando pantallas (MuCho / BASIC)
 
-Cómo modificar el contenido y las propiedades de una pantalla.
+# Cómo modificar el contenido y las propiedades de una pantalla.
 
-1. Seleccionar pantalla
-  - Haz clic sobre el nodo en el editor o búscalo por nombre.
+### Seleccionar pantalla
+- Hacer doble clic sobre el nodo a editar o pulsar sobre su rueda dentada.
 
-2. Editar texto
-  - Modifica el bloque de texto principal; respeta el límite de columnas.
+### Renombrar la pantalla
+- Hacer clic en el nombre de la pantalla o en `lápiz` y podrás ponerle un nombre, este nombre `no aparecerá en tu aventura`, solo es descriptivo para el proyecto.
 
-3. Configuración de página
-  - Activa `Configuración específica` para definir INK/PAPER/BRIGHT/FLASH para esa pantalla.
+### Vista sencilla/avanzada
+- Con este botón podemos intercambiar entre `vista sencilla` para proyectos BASIC o una `vista avanzada` para los proyectos MuCho o CYD.
+- En la `vista avanzada` tendremos acceso a la `AYUDA SINTAXIS MUCHO` desde donde podremos seleccionar el código a insertar en el proyecto.
 
-4. Gestionar opciones
-  - Añade, edita o elimina opciones desde la sección de outputs.
-  - Reordena opciones si el orden es importante para la exportación.
+### Insertar Imagen
+- Pulsando en este botón podemos seleccionar un imagen en formato .SCR que se mostrará en el primer tercio de la pantalla de juego.
+- Debe estar situada al principio de la caja de texto, ya que cualquier cosa que este en las primeras 8 líneas de la caja de texto por encima de la imagen no se mostrara en el juego.
 
-5. Metadatos
-  - Añade etiquetas, grupos o notas para organizar pantallas relacionadas.
+### Regla de guía
+- Línea discontinua vertical en la caja de texto, nos indica el limite de caracteres en horizontal definidos en el cajetín, `32` por defecto.
+- Haciendo clic en el y borrando el contenido tendremos acceso a las diferentes opciones para configurar las columnas de pantalla.
+- Hay que tener en cuenta que es una mera `guía visual` y no tiene efecto en el juego.
 
-6. Borrar y deshacer
-  - Usa la papelera para eliminar un nodo; confirma antes de borrar.
-  - Usa `Deshacer` para revertir cambios recientes.
+### Pantalla completa
+- El icono rectangular junto al cajetín de regla de guía nos permite poner la ventana en pantalla completa, para restaurar a vista normal usamos la `X`.
 
-Consejo: prueba cambios en el emulador antes de exportar la historia final.
+### Caja de texto
+- Aquí es donde contamos la aventura, insertamos imágenes y código.
+- Hay que tener en cuenta siempre las limitaciones de filas y columnas:
+	- Las `imágenes` ocupan 8 líneas.
+	- Cada `Opción` que tenga el `nodo` ocupa 1 línea y el `separador` ocupa 1 mas.
+	- El código y comentarios de Mucho no nos restan líneas.
+
+## Opciones
+- Aquí definimos cuantas opciones tendremos para elegir.
+- Añadimos mas opciones haciendo clic en `+ Añadir opción` y las eliminamos con el botón `X`.
+- Pulsando en el texto podemos escribir lo que se mostrará en el juego.
+- Solo es posible una línea de texto por opción.
+
+### Configuración de Colores
+- Si marcamos la casilla `Cambiar configuración para esta y siguientes páginas` podemos elegir los colores del borde, página, separador y opciones para esta pantalla y las siguientes.
+- Debemos tener en cuenta que como indica la opción, la configuración general deja de tener efecto a partir de esta pantalla, y debemos reconfigurar los colores si queremos realizar otro cambio mas adelante, y no solo desmarcar la opción.
+
+Con la `X` de la esquina superior cerramos y guardamos los cambios.
