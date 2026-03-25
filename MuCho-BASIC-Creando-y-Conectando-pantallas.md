@@ -2,26 +2,23 @@
 
 # Creando y conectando pantallas (MuCho / BASIC)
 
-Pasos para crear pantallas (nodos) y enlazarlas entre sí.
+Como crear pantallas (nodos) y enlazarlas entre sí.
 
-1. Crear una pantalla
-  - Haz clic en `Pantalla` para añadirla al espacio de trabajo.
-  - Haz doble click o pulsa en la rueda dentada en la pantalla que has añadido.
+### Crear una pantalla
+  - Haz clic en el botón `Pantalla` para añadirla al espacio de trabajo.
+  
+### Conectar pantallas o referencias
+  - Para conectar dos pantallas/nodos entre si haz clic y mantén pulsado sobre el conector `verde` a la derecha de la pantalla y mueve el ratón hasta el `nodo` o `referencia` a conectar.
 
+### Desconectar pantallas o referencias
+  - Para desconectar dos nodos entre si haz clic derecho sobre la línea que los conecta o haz clic en el punto de conexión entre ellas y llévalo a otro nodo.
 
-2. Añadir opciones
-  - En la sección de opciones/outputs, añade cada respuesta que quieras mostrar.
-  - Cada opción puede tener texto corto y una etiqueta interna.
+### Interconexión de nodos
+- De cada `opción` de un nodo/pantalla solo puede salir una línea de conexión, pero a un nodo pueden llegar múltiples líneas de conexión.
+- A un nodo `Referencia` pueden llegar múltiples líneas de conexión pero no puede salir ninguna.
 
-3. Conectar pantallas
-  - Arrastra desde el punto de salida (output) de una pantalla hasta la pantalla de destino.
-  - Comprueba que la conexión aparece en el diagrama y en la lista de conexiones del proyecto.
-
-4. Condiciones y variables
-  - Si una transición depende de una variable, añade la condición en la conexión.
-  - Utiliza variables globales para rutas complejas.
-
-5. Probar el flujo
-  - Exporta el TAP BASIC y pruébalo en un emulador o el MuCho, lo compilas con dicha herramientas y pruebas con el emulador.
-
-Consejo: nombra pantallas clave (inicio, final, cofres) para encontrarlas rápidamente.
+### Agrupar pantallas
+Haciendo clic en `Grupo` añadimos una ventana para agrupar dentro de ella varios nodos/referencias para tenerlos identificados de una forma específica.
+- Si arrastramos nodos sobre la ventana `grupo` quedarán vinculados a ese `grupo` y si movemos la  ventana, todos los nodos dentro se moverán con ella.
+- Si sacamos un nodo del `grupo` en el que está, dejara de estar vinculado a esa ventana `grupo`.
+- Haciendo doble clic en ella o en la rueda dentada podemos definir un `color` y un `nombre` para el `grupo`, además sabremos cuantos nodos lo componen.
