@@ -20,5 +20,5 @@ Como crear pantallas (nodos) y enlazarlas entre sí.
 ### Agrupar pantallas
 Haciendo clic en `Grupo` añadimos una ventana para agrupar dentro de ella varios nodos/referencias para tenerlos identificados de una forma específica.
 - Si arrastramos nodos sobre la ventana `grupo` quedarán vinculados a ese `grupo` y si movemos la  ventana, todos los nodos dentro se moverán con ella.
-- Si sacamos un nodo del `grupo` en el que está, dejara de estar vinculado a esa ventana `grupo`.
+- Si sacamos un nodo del `grupo` en el que está, dejará de estar vinculado a esa ventana `grupo`.
 - Haciendo doble clic en ella o en la rueda dentada podemos definir un `color` y un `nombre` para el `grupo`, además sabremos cuantos nodos lo componen.
