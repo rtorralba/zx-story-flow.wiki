@@ -22,3 +22,6 @@ Haciendo clic en `Grupo` añadimos una ventana para agrupar dentro de ella vario
 - Si arrastramos nodos sobre la ventana `grupo` quedarán vinculados a ese `grupo` y si movemos la  ventana, todos los nodos dentro se moverán con ella.
 - Si sacamos un nodo del `grupo` en el que está, dejará de estar vinculado a esa ventana `grupo`.
 - Haciendo doble clic en ella o en la rueda dentada podemos definir un `color` y un `nombre` para el `grupo`, además sabremos cuantos nodos lo componen.
+
+### Establecer como inicio
+- Si hacemos clic derecho sobre cualquier nodo tenemos la opción `Establecer como inicio` que nos permite iniciar el juego desde esta pantalla al crear el .tap para labores de testeo.
