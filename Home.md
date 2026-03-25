@@ -21,5 +21,3 @@ Recuerda que para cualquier duda que no te resuelva este manual, error que detec
   - [Creando y relacionando pantallas](CYD-Creando-y-Relacionando-pantallas)
   - [Editando pantallas](CYD-Editando-pantallas)
   - [Exportar CYD](CYD-Exportar-CYD)
-
-Si quieres que genere capturas de pantalla o que extraiga ejemplos concretos del repositorio, indícamelo y los incluiré en las páginas relevantes.
