@@ -31,7 +31,7 @@
 	- Cada `Opción` que tenga el `nodo` ocupa 1 línea y el `separador` ocupa 1 mas.
 	- El código y comentarios de Mucho no nos restan líneas.
 
-## Opciones
+### Opciones
 - Aquí definimos cuantas opciones tendremos para elegir.
 - Añadimos mas opciones haciendo clic en `+ Añadir opción` y las eliminamos con el botón `X`.
 - Pulsando en el texto podemos escribir lo que se mostrará en el juego.
