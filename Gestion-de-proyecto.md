@@ -24,7 +24,7 @@ Exporta una imagen PNG de todo el mapa.
 Genera la versión BASIC y la encapsula en un TAP para que puedas reproducirla directamente en tu emulador o ZX Spectrum 128K o superior.
 
 #### 📜 MuCho
-Exporta un ficher de tipo MuCho (txt) para que puedas usar en un proyecto y compilarlo usando dicho motor.
+Exporta un fichero de tipo MuCho (txt) para que puedas usar en un proyecto y compilarlo usando dicho motor.
 
 #### ⌨️ BASIC
 Podrás descargar el código BASIC de la aventura por opciones.
