@@ -1,7 +1,5 @@
 [[Home]]
 
-# Editando pantallas (MuCho / BASIC)
-
 # Cómo modificar el contenido y las propiedades de una pantalla.
 
 ### Seleccionar pantalla
