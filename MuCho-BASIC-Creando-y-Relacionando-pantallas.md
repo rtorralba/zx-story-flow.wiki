@@ -1,6 +1,6 @@
 [[Home]]
 
-# Creando y conectando pantallas (MuCho / BASIC)
+# Creando y Relacionando pantallas (MuCho / BASIC)
 
 Como crear pantallas (nodos) y enlazarlas entre sí.
 
