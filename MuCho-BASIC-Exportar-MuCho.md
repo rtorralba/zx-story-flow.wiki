@@ -2,14 +2,9 @@
 
 # Exportar MuCho
 
-Cómo exportar al formato MuCho (.txt) compatible con el motor MuCho.
+Como exportar tu proyecto a un archivo MuCho (.txt)
 
-1. Selecciona `Export` → `MuCho` o `Exportar MuCho`.
-2. Ajustes habituales:
-  - `Marcas de párrafo`: incluye `$P` u otras marcas si se requieren.
-  - `Atributos`: exporta `attr:`, `dattr:` e `iattr:` según la configuración de color.
-3. Descarga el `.txt` resultante.
-4. Prueba el archivo en el motor MuCho o en las herramientas que uses para ejecutar MuCho.
+Selecciona Proyecto → Exportar → MuCho.
+Por defecto el .txt tendrá el nombre del proyecto, puedes cambiarlo y guardar el proyecto en tu ordenador.
 
-Notas:
-- MuCho tiene su propio conjunto de marcas; revisa la documentación de MuCho para los detalles de compatibilidad.
+Recuerda que si lo que quieres es ejecutar tu juego en un Spectrum real o un emulador debes exportar tu proyecto a .TAP, este archivo es solo para utilizar con MuCho.
