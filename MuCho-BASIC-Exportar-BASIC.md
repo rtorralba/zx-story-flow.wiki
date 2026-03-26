@@ -1,6 +1,6 @@
 [[Home]]
 
-### Exportar BASIC
+# Exportar BASIC
 
 Como exportar tu proyecto a un archivo de BASIC (.bas)
 
