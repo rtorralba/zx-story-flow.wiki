@@ -38,7 +38,7 @@
 - Solo es posible una línea de texto por opción.
 
 ### Configuración de Colores
-- Si marcamos la casilla `Cambiar configuración para esta y siguientes páginas` podemos elegir los colores del borde, página, separador y opciones para esta pantalla y las siguientes.
-- Debemos tener en cuenta que como indica la opción, la configuración general deja de tener efecto a partir de esta pantalla, y debemos reconfigurar los colores si queremos realizar otro cambio mas adelante, y no solo desmarcar la opción.
+- Si marcamos la casilla `Configuración de Colores` podemos elegir los colores del borde, página, separador y opciones para esta pantalla, que serán heredados por las sucesivas pantallas a menos que se indique una nueva `Configuración de Colores` en otra pantalla.
+- Con la opción `Limpiado` realizaremos un borrado de atributos de `Todo`, solo de la `Pagina` o únicamente de la `Interfaz`
 
 Con la `X` de la esquina superior cerramos y guardamos los cambios.
