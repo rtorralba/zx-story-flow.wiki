@@ -15,6 +15,7 @@
 ### Insertar Imagen
 - Pulsando en este botón podemos seleccionar un imagen en formato .SCR que se mostrará en el primer tercio de la pantalla de juego.
 - Debe estar situada al principio de la caja de texto, ya que cualquier cosa que este en las primeras 8 líneas de la caja de texto por encima de la imagen no se mostrara en el juego.
+- Los `nombres de archivo` de las imágenes son `caseninsensitive`, solo pueden ser letras y números sin espacios y no mas de 10 caracteres.
 
 ### Regla de guía
 - Línea discontinua vertical en la caja de texto, nos indica el limite de caracteres en horizontal definidos en el cajetín, `32` por defecto.
